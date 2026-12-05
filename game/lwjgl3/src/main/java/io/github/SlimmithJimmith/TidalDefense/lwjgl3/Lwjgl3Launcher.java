@@ -31,7 +31,7 @@ public class Lwjgl3Launcher {
         configuration.setWindowedMode(1200, 900);
         //// You can change these files; they are in lwjgl3/src/main/resources/ .
         //// They can also be loaded from the root of assets/ .a
-        configuration.setWindowIcon("assets/PowerUp.png");
+        configuration.setWindowIcon("PowerUp.png");
         return configuration;
     }
 }
