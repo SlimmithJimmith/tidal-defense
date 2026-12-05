@@ -118,7 +118,7 @@ public class MainMenu {
         mainMenuTable.setFillParent(true);
 
         mainMenuTable.center().top();
-        Texture title = new Texture("title.png");
+        Texture title = new Texture("Title.png");
         Image titleImage = new Image(new TextureRegionDrawable(new TextureRegion(title)));
         titleImage.setScaling(Scaling.fit);
 
