@@ -102,7 +102,7 @@ public class GameOver {
         Table goTable = new Table();
         goTable.setFillParent(true);
 
-        gameOverBgTex = new Texture("GameOver_Bg.png");
+        gameOverBgTex = new Texture("GameOver_bg.png");
         gameOverBgTex.setFilter(Texture.TextureFilter.Linear, Texture.TextureFilter.Linear);
         goTable.setBackground(new TextureRegionDrawable(new TextureRegion(gameOverBgTex)));
         goTable.top().center();
